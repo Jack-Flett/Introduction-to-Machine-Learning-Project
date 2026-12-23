@@ -1,0 +1,13 @@
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+xgboost==3.4.1
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+streamlit==1.68.0
+altair==6.4.0
+shap==0.54.1
+jupyter==1.1.1
+reportlab==5.1.3
